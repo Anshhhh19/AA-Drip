@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background-image: url('image.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.container {
+  text-align: center;
+}
+
+
+.logo {
+  width: 280px;
+  margin-bottom: 50px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.08);
+}
+
+
+.button-container {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 12px 36px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-decoration: none;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  color: white;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+.login-btn {
+  background-color: #154a8a; /* dark blue tone */
+}
+
+.signup-btn {
+  background-color: #9acd32; /* yellowgreen */
+}
+
+
+.login-btn:hover {
+  background-color: #1c5db3;
+  transform: scale(1.05);
+}
+
+.signup-btn:hover {
+  background-color: #b2e34c;
+  transform: scale(1.05);
+}
+.signup-btn:hover {
+  background-color: #b2e34c;
+  transform: scale(1.05);
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop | AA-drip!</title>
+  <link rel="stylesheet" href="products.css" />
+</head>
+<body>
+  <header class="navbar">
+    <img src="logo.png" alt="AA-drip Logo" class="nav-logo" />
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="products.html" class="active">Shop</a>
+      <a href="cart.html">Cart</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="shop-header">
+    <h1>Our Latest Collection</h1>
+    <p>Fresh, bold, and designed to drip differently!</p>
+  </section>
+
+  <section class="products-grid">
+    <div class="product-card">
+      <img src="tshirt.jpg" alt="T-shirt" />
+      <h3>Street Tee</h3>
+      <p>₹799</p>
+      <button class="add-btn" onclick="addToCart('Street Tee')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="hoodie.jpg" alt="Hoodie" />
+      <h3>Oversized Hoodie</h3>
+      <p>₹1,299</p>
+      <button class="add-btn" onclick="addToCart('Oversized Hoodie')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="shoes.jpg" alt="Sneakers" />
+      <h3>Street Sneakers</h3>
+      <p>₹2,499</p>
+      <button class="add-btn" onclick="addToCart('Street Sneakers')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="cap.jpg" alt="Cap" />
+      <h3>Drip Cap</h3>
+      <p>₹499</p>
+      <button class="add-btn" onclick="addToCart('Drip Cap')">Add to Cart</button>
+    </div>
+  </section>
+
+  
+  <script>
+    function addToCart(item) {
+      alert(item + " added to cart!");
+    }
+  </script>
+</body>
+</html>
