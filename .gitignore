@@ -1,0 +1,13 @@
+# build files
+*.exe
+*.o
+*.obj
+/SchoolSMS
+
+# system files
+Thumbs.db
+.DS_Store
+
+# local data
+students.txt
+teachers.txt

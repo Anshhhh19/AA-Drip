@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart | AA-drip!</title>
+  <link rel="stylesheet" href="cart.css" />
+</head>
+<body>
+  <header class="navbar">
+    <img src="logo.png" alt="AA-drip Logo" class="nav-logo" />
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="cart.html" class="active">Cart</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="cart-section">
+    <h1>Your Cart</h1>
+    <div class="cart-container">
+      <div class="cart-item">
+        <img src="tshirt.jpg" alt="Street Tee">
+        <div class="item-info">
+          <h3>Street Tee</h3>
+          <p>₹799</p>
+        </div>
+        <button class="remove-btn" onclick="removeItem(this)">Remove</button>
+      </div>
+
+      <div class="cart-item">
+        <img src="hoodie.jpg" alt="Oversized Hoodie">
+        <div class="item-info">
+          <h3>Oversized Hoodie</h3>
+          <p>₹1,299</p>
+        </div>
+        <button class="remove-btn" onclick="removeItem(this)">Remove</button>
+      </div>
+
+      <div class="cart-summary">
+        <h2>Cart Total: ₹2,098</h2>
+        <a href="checkout.html" class="checkout-btn">Proceed to Checkout</a>
+      </div>
+    </div>
+  </section>
+
+
+  <script>
+    function removeItem(button) {
+      button.parentElement.remove();
+      alert("Item removed from cart!");
+    }
+  </script>
+</body>
+</html>
